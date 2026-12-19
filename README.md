@@ -4,19 +4,23 @@ Ultima Onlineの会話やクエストの文章を日本語へ翻訳し、相手�
 
 ## ダウンロード
 
-**[0.13.0 β15.5 Windows用ZIP](https://github.com/vegatty/uo-translation-tool-releases/releases/download/v0.13.0-beta15.5/UoTranslationTool-0.13.0-beta15.5-win-x64.zip)**（約104MB）
+**[0.13.0 β15.6 Windows用ZIP](https://github.com/vegatty/uo-translation-tool-releases/releases/download/v0.13.0-beta15.6/UoTranslationTool-0.13.0-beta15.6-win-x64.zip)**（約107MB）
 
-[リリース情報](https://github.com/vegatty/uo-translation-tool-releases/releases/tag/v0.13.0-beta15.5) ／ [SHA-256](https://github.com/vegatty/uo-translation-tool-releases/releases/download/v0.13.0-beta15.5/UoTranslationTool-0.13.0-beta15.5-win-x64.zip.sha256)
+[リリース情報](https://github.com/vegatty/uo-translation-tool-releases/releases/tag/v0.13.0-beta15.6) ／ [SHA-256](https://github.com/vegatty/uo-translation-tool-releases/releases/download/v0.13.0-beta15.6/UoTranslationTool-0.13.0-beta15.6-win-x64.zip.sha256)
 
 - Windows 11 x64。ZIPはすべて展開し、EXEと同梱フォルダーを一緒に保管してください。
 - `00_はじめに.html` を読み、`UoTranslation.WinUI.exe` を起動します。
 - 「はじめての準備」から翻訳モデルとジャーナルを準備してください。初回のモデル取得にはインターネット接続と空き容量が必要です。
 - 実行ファイルは未署名です。Windowsから警告が出る場合があります。配布元とSHA-256を確認し、保護機能を無効にしないでください。
 
+## β15.6の変更点
+
+日本語名は「ブリタニア冒険手帳」、英語名は「UO Translator」です。手帳と赤い羽根ペンのアイコン、タイトルバー右側のバージョン表示に変更しました。操作はβ15.5と同じです。
+
 ## 使い方
 
 - [UO職業案内所の紹介・詳しい説明書](https://w.atwiki.jp/uo00/pages/1645.html)
-- [動画ガイド（日本語・英語）](https://vegatty.github.io/uo-translation-tool-releases/)
+- [動画ガイド（日本語・英語、β15.5撮影・β15.6対応）](https://vegatty.github.io/uo-translation-tool-releases/)
 - アプリ上部の「かんたんガイド」で操作を練習できます。「せつめいしょ」はオフラインでも開けます。
 - ECでは、利用するキャラクターで「発言ログをファイルに保存する」を有効にしてください。
 
@@ -30,7 +34,7 @@ Ultima Onlineの会話やクエストの文章を日本語へ翻訳し、相手�
 
 ## English
 
-Free Windows 11 x64 tool for Ultima Online. It reads journal logs and captured text, translates locally after downloading the model, and helps you prepare replies. Extract the ZIP, open `00_はじめに.html` and select English, then launch `UoTranslation.WinUI.exe`. The app includes an English manual and ten offline walkthroughs. See the [video guide](https://vegatty.github.io/uo-translation-tool-releases/) for the overview and individual steps.
+Free Windows 11 x64 tool for Ultima Online. It reads journal logs and captured text, translates locally after downloading the model, and helps you prepare replies. Extract the ZIP, open `00_はじめに.html` and select English, then launch `UoTranslation.WinUI.exe`. The app includes an English manual and ten offline walkthroughs. The β15.6 update changes the app name, icon and version indicator; the β15.5 recording remains valid. See the [video guide](https://vegatty.github.io/uo-translation-tool-releases/) for the overview and individual steps.
 
 Copyright (c) 2026 Rina@227  
 Built with PLaMo
