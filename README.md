@@ -1,55 +1,36 @@
-# UO翻訳ツール
+# ブリタニア冒険手帳 UO Translator
 
-UOの英語クエストや文書を日本語で読むための、Windows用ツールです。
-画面の英文を撮影して文字にし、Chromeで開いたChatGPTへ送って翻訳します。
+Ultima Onlineの会話やクエストの文章を日本語へ翻訳し、相手の言語で返信できる無料のWindows用アプリです。翻訳用モデルの取得後は、PC内でPLaMoを使って翻訳します。Classic Client（2D）とEnhanced Client（EC）に対応します。
 
 ## ダウンロード
 
-**[v0.12.0 β1 — Windows用ZIP](https://github.com/vegatty/uo-translation-tool-releases/releases/download/v0.12.0-beta1/UoTranslation-v0.12.0-beta1-win-x64.zip)**（約56MB）
+**[0.13.0 β15.5 Windows用ZIP](https://github.com/vegatty/uo-translation-tool-releases/releases/download/v0.13.0-beta15.5/UoTranslationTool-0.13.0-beta15.5-win-x64.zip)**（約104MB）
 
-[リリース説明](https://github.com/vegatty/uo-translation-tool-releases/releases/tag/v0.12.0-beta1) / [SHA-256](https://github.com/vegatty/uo-translation-tool-releases/releases/download/v0.12.0-beta1/UoTranslation-v0.12.0-beta1-win-x64.zip.sha256)
+[リリース情報](https://github.com/vegatty/uo-translation-tool-releases/releases/tag/v0.13.0-beta15.5) ／ [SHA-256](https://github.com/vegatty/uo-translation-tool-releases/releases/download/v0.13.0-beta15.5/UoTranslationTool-0.13.0-beta15.5-win-x64.zip.sha256)
 
-ZIPを「すべて展開」し、フォルダー内の **UoTranslation.App.exe** を起動してください。GitHubの「Source code」はアプリ本体ではありません。フォルダー全体を残して使用します。
-
-## 必要な環境
-
-- Windows 11（64bit）、Windowsの英語OCR
-- Google Chrome、ChatGPTアカウント、インターネット接続
-
-APIキーや有料AI契約は不要です。AIサービス側の利用制限はあります。
-Chromeを既定ブラウザーにする必要はありません。.NETとAutoHotkeyは同梱しています。
+- Windows 11 x64。ZIPはすべて展開し、EXEと同梱フォルダーを一緒に保管してください。
+- `00_はじめに.html` を読み、`UoTranslation.WinUI.exe` を起動します。
+- 「はじめての準備」から翻訳モデルとジャーナルを準備してください。初回のモデル取得にはインターネット接続と空き容量が必要です。
+- 実行ファイルは未署名です。Windowsから警告が出る場合があります。配布元とSHA-256を確認し、保護機能を無効にしないでください。
 
 ## 使い方
 
-1. Chromeで翻訳専用の空のChatGPTチャットを開き、アプリのセットアップを行います。
-2. UOの英文に撮影枠を合わせ、「撮影」を押します。
-3. 長文は自分でスクロールし、少し重ねて続きを撮影します。
-4. 「OCR・履歴」で画像と英文を確認し、誤読があれば修正します。
-5. 「翻訳」を押し、Chromeに返った日本語訳を確認します。
+- [UO職業案内所の紹介・詳しい説明書](https://w.atwiki.jp/uo00/pages/1645.html)
+- [動画ガイド（日本語・英語）](https://vegatty.github.io/uo-translation-tool-releases/)
+- アプリ上部の「かんたんガイド」で操作を練習できます。「せつめいしょ」はオフラインでも開けます。
+- ECでは、利用するキャラクターで「発言ログをファイルに保存する」を有効にしてください。
 
-1枚だけでも翻訳できます。撮影だけでは送信しません。翻訳後も現在の画像と英文は残り、撮影を追加できます。別のクエストへ移るときは「新しく始める」を使います。
+翻訳結果にはOCRの読み違いやAIの誤訳が含まれる場合があります。重要な数字や固有名詞は原文と照合してください。ゲームのメモリーや通信は操作しません。返信や地点リンクは利用者自身が確認して送信します。
 
-## 確認範囲と制限
+## 不具合報告・利用条件
 
-- 同一処理の開発候補で、CCの複数枚撮影→Chromeへの送信→新しい日本語訳、消去確認のキャンセル後保持を実機確認しました。名称・文書を整理した配布ビルド自体の実機動作は未確認です。
-- EC、別PC、高DPI、長時間使用は未検証です。
-- 読み順・人物名などのOCR誤読、AIの誤訳や省略が起こります。数字・条件・名前・行き先は原画像と比べてください。
-- 設定の開閉やサイズ変更には、性能測定で遅くなった項目が残っています。
-- ジャーナル専用機能、日本語返信、撮影と同時のAI送信は含みません。
-- 画像と本文は自動保存しません。消去・終了後の復元はできません。
-- 未署名アプリです。セキュリティ保護を無効化して使用しないでください。
+[GitHub Issues](https://github.com/vegatty/uo-translation-tool-releases/issues)へ、版名、2D/EC、操作手順、エラー表示を分かる範囲でお知らせください。認証情報やアカウント名は不要です。
 
-ゲーム内の操作・発言の自動化、ゲームのメモリ・通信・ファイルの変更は行いません。撮影画像や履歴を自動収集しません。初期準備や「翻訳」を実行すると、その指示または翻訳用文章を利用者のChatGPTへ送ります。
+同梱の説明書と notices に、使用しているソフトウェアと各ライセンスの情報を記載しています。翻訳モデルの取得前には利用条件を確認してください。本アプリはUltima Onlineの公式製品ではありません。
 
-## 試用案内・不具合報告
+## English
 
-無料で試用できます。開発途中のため動作保証はありません。原画像と翻訳内容、各サービスの利用条件を確認して使用してください。
+Free Windows 11 x64 tool for Ultima Online. It reads journal logs and captured text, translates locally after downloading the model, and helps you prepare replies. Extract the ZIP, open `00_はじめに.html` and select English, then launch `UoTranslation.WinUI.exe`. The app includes an English manual and ten offline walkthroughs. See the [video guide](https://vegatty.github.io/uo-translation-tool-releases/) for the overview and individual steps.
 
-不具合報告は任意です。[Issues](https://github.com/vegatty/uo-translation-tool-releases/issues)へ、版名、CC/EC、操作手順、エラー表示を分かる範囲でお知らせください。認証情報・アカウント名は不要です。
-
-本体の試用案内はZIP内のTRIAL-NOTICE.txt、第三者ソフトウェアの通知はlicenses、AutoHotkeyの対応ソースはthird-party-sourceに含みます。第三者のライセンス上の権利を制限しません。本体へ新たなオープンソースライセンスを付与するものではありません。
-
-UO・Google Chrome・ChatGPT/OpenAIの公式製品ではありません。公式シャードでの利用許可を確認済みと示すものではありません。
-
-Copyright (c) 2026 Rina@227
-
+Copyright (c) 2026 Rina@227  
+Built with PLaMo
